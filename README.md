@@ -250,9 +250,9 @@ The results can support product recommendations, cross-selling, targeted marketi
 
 **Team Members:**
 
-1. Maisuriya Diya Arjunbhai
-2. Ahir Diya Bhartbhai
-3. Dhole Neha Bhartbhai
+1. Maisuriya Diya Arjunbhai (8293)
+2. Ahir Diya Bhartbhai (8186)
+3. Dhole Neha Bhartbhai (8200)
 
 **Course:** BCA Data Science  
 **College:** Vidya Bharti Trust College
